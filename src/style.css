@@ -3,3 +3,13 @@
 body{
     background: white;
 }
+h1{
+    font: size 18px;
+    text-align: center;
+     margin: top 50px;
+}
+p{
+    text-align: center;
+    font: size 18px;
+    color: blue;
+}
